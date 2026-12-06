@@ -2,6 +2,7 @@
 title: "Waypoints"
 description: "Local-first iPhone travel itinerary that drafts bookings from shared emails, screenshots and PDFs on-device"
 date: "November 2026"
+appStoreURL: "https://apps.apple.com/us/app/waypoints-travel-itinerary/id6820371880"
 ---
 
 Waypoints puts every part of a trip (flights, trains, lodging, activities, restaurants and notes) into one chronological itinerary grouped by day. Open a trip and see what's next, when and where it is, and the confirmation code you'll need when you get there.
